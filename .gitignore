@@ -1,0 +1,8 @@
+# Fișiere temporare / build / checker
+checker/
+*.log
+*.tmp
+*.class
+*.jar
+/out/
+/bin/
